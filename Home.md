@@ -94,7 +94,7 @@
 | [17. Quest System](https://github.com/chungheonLee0325/Sonheim/wiki/17_Quest_System) | 단계별 목표·NPC·월드 오브젝트·보상 |
 | [18. UMG v2](https://github.com/chungheonLee0325/Sonheim/wiki/18_UMG_v2_Migration) | 화면 개편 전후, 입력·알림·키 안내·Widget Blueprint |
 | [19. World Map & Fast Travel](https://github.com/chungheonLee0325/Sonheim/wiki/19_World_Map_System) | 탐험 안개·미니맵·지도 탭·빠른 이동 표석·도감 서식지 |
-| [20. Agent MCP 기반 UI 성능 분석과 최적화](https://github.com/chungheonLee0325/Sonheim/wiki/20_UI_Performance_Profiling) | 이벤트 프레임 측정·인벤토리/화면 생성 비용 개선·CPU/GPU 분석 |
+| [20. UI Performance](https://github.com/chungheonLee0325/Sonheim/wiki/20_UI_Performance_Profiling) | 이벤트 프레임 측정·인벤토리/화면 생성 비용 개선·CPU/GPU 분석 |
 | [21. Game UI Framework](https://github.com/chungheonLee0325/Sonheim/wiki/21_UI_Framework) | 게임과 분리한 UI 플러그인: 태그 레이어, 화면·팝업 수명, 비동기 열기, 알림 큐 |
 
 ---
